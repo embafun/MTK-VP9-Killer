@@ -4,4 +4,4 @@ version=v1.3
 versionCode=130
 author=Semih Eres
 description=Disables buggy MediaTek VP9 and Secure VP9 hardware decoders to help prevent YouTube resolution fallbacks.
-updateJson=https://raw.githubusercontent.com/SEMIHERES/MTK-VP9-Killer/main/update.json
+updateJson=https://raw.githubusercontent.com/embafun/MTK-VP9-Killer/main/update.json
